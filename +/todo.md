@@ -44,9 +44,9 @@
 - [x] Forward Naoual's mail to Jadstone à Dyhia
 - [x] youtube video coaching Sandrine
 [Vidéo coaching Sandrine Julie - YouTube](https://www.youtube.com/watch?v=iLTast16ivg&t=102s)
-- [ ] Read "Taches" pdf coaching
+- [x] Read "Taches" pdf coaching
 - [ ] Rdv Dr Dupas for my leg
-- [ ] Lab kan testi yaptir : 06/01 mardi
+- [x] Lab kan testi yaptir : 06/01 mardi
 - [x] Mails de Naoual !! 
 - [x] Secu SAM : Print doc and prepare letters to send !
 - [x] AVS OCAS : Print doc and prepare letters to send !
@@ -61,8 +61,8 @@
 - [x] New declaration Secu CPAM (see with Naoual)
 - [x] Print formulaire, Secu
 - [x] Take an appointment Secu CPAM 92
-- [ ] Orogone : for Mars 2026 les cooptation (une régularisation de la cooptation à ton retour) see mail 19 Dec Naoual
-- [ ] Orogone Laurent coopt payment : check BultenS Dec 2025 ! 
+- [x] Orogone : for Mars 2026 les cooptation (une régularisation de la cooptation à ton retour) see mail 19 Dec Naoual
+- [x] Orogone Laurent coopt payment : check BultenS Dec 2025 ! 
 - [x] Demande OCAS aide 300 euros : à refaire 
 - [x] Visa for London
 - [x] Reservation Harry P.
@@ -71,7 +71,7 @@
 - [x] Facture Regina à envoyer : Abeille
 - [x] Swica : voir Naoual
 - [x] Call Swica
-- [ ] Swica 10 payments (Avril 2026 - Jan 2027)
+- [x] Swica 10 payments (Avril 2026 - Jan 2027)
 - [x] Swica Avril 2026 pay
 
 

@@ -28,7 +28,8 @@ create a new note, ex : Coach pro
 
 "#" : header 1
 "##" : header 2
-"- " : bullet
+"-" : bullet
 star : *italique vert*
 star star : **bold**
 # todo
+
